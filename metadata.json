@@ -1,0 +1,5 @@
+{
+  "name": "Contact Management System",
+  "description": "A web application for managing contact information with separate views for admins and users. Admins can add, edit, and view contacts, while users can view and search for contacts.",
+  "requestFramePermissions": []
+}
